@@ -2,7 +2,7 @@
   "name": "hw-33-react",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://NazarBond.github.io/HW-33-react/",
+  "homepage": "https://NazarBond.github.io/HW-33/",
   "type": "module",
   "scripts": {
     "dev": "vite",
